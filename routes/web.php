@@ -16,3 +16,8 @@ Route::get('/services', function () {
 Route::get('/faq', function () {
     return view('faq');
 })->name('faq');
+
+use App\Http\Controllers\AccreditationController;
+
+Route::get('/accreditation', [AccreditationController::class, 'create'])->name('accreditation.create');
+Route::post('/accreditation', [AccreditationController::class, 'store'])->name('accreditation.store');

@@ -10,7 +10,7 @@
         <ol class="breadcrumb d-flex justify-content-center mb-0 wow fadeInDown" data-wow-delay="0.3s">
             <li class="breadcrumb-item"><a href="{{ url('/') }}">Home</a></li>
             <li class="breadcrumb-item"><a href="#">Pages</a></li>
-            <li class="breadcrumb-item active text-primary">About</li>
+            <li class="breadcrumb-item active text-warning">About</li>
         </ol>    
     </div>
 </div>
@@ -22,7 +22,7 @@
         <div class="row g-5">
             <div class="col-xl-6 wow fadeInLeft" data-wow-delay="0.2s">
                 <div class="about-item-content bg-white rounded p-5 h-100">
-                    <h4 class="text-primary">À propos de SNC</h4>
+                    <h4 class="text">À propos de SNC</h4>
                     <h1 class="display-4 mb-4">Votre plateforme d’événements professionnels</h1>
                     <p>
                         SNC facilite la participation aux événements grâce à la location de stands, la gestion des plateaux OFF, l’organisation de colloques et la délivrance d’accréditations.
@@ -30,9 +30,9 @@
                     <p>
                         Notre objectif est de fournir un espace fonctionnel et attractif pour tous les acteurs et participants, qu’ils soient exposants, intervenants ou médias.
                     </p>
-                    <p class="text-dark"><i class="fa fa-check text-primary me-3"></i>Des stands adaptés à chaque activité</p>
-                    <p class="text-dark"><i class="fa fa-check text-primary me-3"></i>Accès simple aux plateaux OFF et colloques</p>
-                    <p class="text-dark mb-4"><i class="fa fa-check text-primary me-3"></i>Gestion efficace des accréditations</p>
+                    <p class="text-dark"><i class="fa fa-check text-white me-3"></i>Des stands adaptés à chaque activité</p>
+                    <p class="text-dark"><i class="fa fa-check text-white me-3"></i>Accès simple aux plateaux OFF et colloques</p>
+                    <p class="text-dark mb-4"><i class="fa fa-check text-white me-3"></i>Gestion efficace des accréditations</p>
                 </div>
             </div>
             <div class="col-xl-6 wow fadeInRight" data-wow-delay="0.2s">
@@ -46,8 +46,8 @@
                         <div class="col-sm-6">
                             <div class="counter-item bg-light rounded p-3 h-100">
                                 <div class="counter-counting">
-                                    <span class="text-primary fs-2 fw-bold" data-toggle="counter-up">150</span>
-                                    <span class="h1 fw-bold text-primary">+</span>
+                                    <span class="text fs-2 fw-bold" data-toggle="counter-up">150</span>
+                                    <span class="h1 fw-bold text">+</span>
                                 </div>
                                 <h4 class="mb-0 text-dark">Stands Réservés</h4>
                             </div>
@@ -55,8 +55,8 @@
                         <div class="col-sm-6">
                             <div class="counter-item bg-light rounded p-3 h-100">
                                 <div class="counter-counting">
-                                    <span class="text-primary fs-2 fw-bold" data-toggle="counter-up">75</span>
-                                    <span class="h1 fw-bold text-primary">+</span>
+                                    <span class="text fs-2 fw-bold" data-toggle="counter-up">75</span>
+                                    <span class="h1 fw-bold text">+</span>
                                 </div>
                                 <h4 class="mb-0 text-dark">Événements Organisés</h4>
                             </div>
@@ -64,8 +64,8 @@
                         <div class="col-sm-6">
                             <div class="counter-item bg-light rounded p-3 h-100">
                                 <div class="counter-counting">
-                                    <span class="text-primary fs-2 fw-bold" data-toggle="counter-up">120</span>
-                                    <span class="h1 fw-bold text-primary">+</span>
+                                    <span class="text fs-2 fw-bold" data-toggle="counter-up">120</span>
+                                    <span class="h1 fw-bold text">+</span>
                                 </div>
                                 <h4 class="mb-0 text-dark">Participants aux Colloques</h4>
                             </div>
@@ -73,8 +73,8 @@
                         <div class="col-sm-6">
                             <div class="counter-item bg-light rounded p-3 h-100">
                                 <div class="counter-counting">
-                                    <span class="text-primary fs-2 fw-bold" data-toggle="counter-up">300</span>
-                                    <span class="h1 fw-bold text-primary">+</span>
+                                    <span class="text fs-2 fw-bold" data-toggle="counter-up">300</span>
+                                    <span class="h1 fw-bold text">+</span>
                                 </div>
                                 <h4 class="mb-0 text-dark">Accréditations Délivrées</h4>
                             </div>
@@ -93,7 +93,7 @@
             <div class="col-xl-6 wow fadeInLeft" data-wow-delay="0.2s">
                 <div class="h-100">
                     <div class="mb-5">
-                        <h4 class="text-primary">Questions Fréquentes</h4>
+                        <h4 class="text-white">Questions Fréquentes</h4>
                         <h1 class="display-4 mb-0">Foire aux Questions</h1>
                     </div>
                     <div class="accordion" id="accordionExample">
@@ -154,4 +154,5 @@
         </div>
     </div>
 </div>
+
 @endsection

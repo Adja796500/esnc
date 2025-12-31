@@ -44,8 +44,8 @@
         <div class="container">
             <nav class="navbar navbar-expand-lg navbar-light"> 
                 <a href="{{ url('/') }}" class="navbar-brand p-0">
-                    <h1 class="text-primary mb-0"><i class="fab fa-slack me-2"></i> E-SNC</h1>
-                    <!-- <img src="{{ asset('img/logo.png') }}" alt="Logo"> -->
+                    <!-- <h1 class="text-primary mb-0"><i class="fab fa-slack me-2"></i> E-SNC</h1> -->
+                    <img src="{{ asset('img/logo.png') }}" alt="Logo"> 
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
                     <span class="fa fa-bars"></span>
@@ -73,7 +73,7 @@
 
     <!-- Carousel Start -->
     <div class="header-carousel owl-carousel">
-        <div class="header-carousel-item bg-primary">
+        <div class="header-carousel-item ">
             <div class="carousel-caption">
                 <div class="container">
                     <div class="row g-4 align-items-center">
@@ -93,7 +93,7 @@
                 </div>
             </div>
         </div>
-        <div class="header-carousel-item bg-primary">
+        <div class="header-carousel-item ">
             <div class="carousel-caption">
                 <div class="container">
                     <div class="row gy-4 gy-lg-0 gx-0 gx-lg-5 align-items-center">
@@ -120,7 +120,7 @@
     <div class="container-fluid service py-5">
         <div class="container py-5">
             <div class="text-center mx-auto pb-5 wow fadeInUp" data-wow-delay="0.2s" style="max-width: 800px;">
-                <h1 class="text-primary">Nos Services</h1>
+                <h1 class="text">Nos Services</h1>
                 <h6 class="display-4 mb-4">Des services adaptés à vos besoins</h6>
                 <p class="mb-0">La plateforme SNC vous propose la location de stands, l’accès aux plateaux OFF, la participation aux colloques et la gestion des accréditations. 
                     Profitez d’un accompagnement complet pour participer à nos événements de manière simple et professionnelle.
@@ -198,7 +198,7 @@
                             <div class="service-content-inner">
                                 <a href="#" class="d-inline-block h4 mb-4">ACCREDITATION</a>
                                 <p class="mb-4">L’accréditation permet aux participants, médias et invités officiels d’obtenir une autorisation d’accès à l’événement et à ses différentes activités.</p>
-                                <a class="btn btn-primary rounded-pill py-2 px-4" href="#">SOUMETTRE VOTRE DEMANDE</a>
+                                <a class="btn btn-primary rounded-pill py-2 px-4" href="{{ route('accreditation.create') }}">SOUMETTRE VOTRE DEMANDE</a>
                             </div>
                         </div>
                     </div>

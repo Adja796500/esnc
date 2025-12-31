@@ -1,4 +1,29 @@
 
+:root {
+    /* Couleurs du logo SNC */
+    --snc-red: #D71C26;
+    --snc-red-dark: #B01720;
+    --snc-red-light: #F28C8E;
+
+    --snc-yellow: #F5D021;
+    --snc-yellow-dark: #E6C01C;
+    --snc-yellow-light: #FFF2B2;
+    
+
+    --snc-green: #2E7D32;
+    --snc-green-dark: #245E27;
+    --snc-green-light: #A5D6A7;
+
+    --snc-white: #FFFFFF;
+
+    
+}
+
+.text {
+    color: #2E7D32;
+}
+
+
 /*** Spinner Start ***/
 #spinner {
     opacity: 0;
@@ -14,14 +39,16 @@
 }
 /*** Spinner End ***/
 
+/*** Back to Top ***/
 .back-to-top {
     position: fixed;
     right: 30px;
     bottom: 30px;
     transition: 0.5s;
     z-index: 99;
+    background: var(--snc-red);
+    color: var(--snc-white);
 }
-
 
 /*** Button Start ***/
 .btn {
@@ -67,37 +94,38 @@
 }
 
 .btn.btn-primary {
-    color: var(--bs-white);
+    color: var(--snc-white);
     border: none;
+    background: var(--snc-red);
 }
 
 .btn.btn-primary:hover {
-    background: var(--bs-dark);
-    color: var(--bs-white);
+    background: var(--snc-red-dark);
+    color: var(--snc-white);
 }
 
 .btn.btn-light {
-    color: var(--bs-primary);
+    color: var(--snc-red);
     border: none;
 }
 
 .btn.btn-light:hover {
-    color: var(--bs-white);
-    background: var(--bs-dark);
+    color: var(--snc-white);
+    background: var(--snc-red);
 }
 
 .btn.btn-dark {
-    color: var(--bs-white);
+    color: var(--snc-white);
     border: none;
 }
 
 .btn.btn-dark:hover {
-    color: var(--bs-primary);
-    background: var(--bs-light);
+    color: var(--snc-red);
+    background: var(--snc-yellow-light);
 }
+/*** Button End ***/
 
-
-/*** Topbar Start ***/ 
+/*** Topbar Start ***/
 .topbar .dropdown-toggle::after {
     border: none;
     content: "\f107";
@@ -105,18 +133,18 @@
     font-weight: 600;
     vertical-align: middle;
     margin-left: 8px;
-    color: var(--bs-primary);
+    color: var(--snc-red);
 }
 
 .topbar .dropdown .dropdown-menu a:hover {
-    background: var(--bs-primary);
-    color: var(--bs-white);
+    background: var(--snc-red);
+    color: var(--snc-white);
 }
 
 .topbar .dropdown .dropdown-menu {
     transform: rotateX(0deg);
     visibility: visible;
-    background: var(--bs-light);
+    background: var(--snc-yellow-light);
     padding-top: 10px;
     border: 0;
     transition: .5s;
@@ -124,10 +152,9 @@
 }
 /*** Topbar End ***/
 
-
 /*** Navbar Start ***/
 .nav-bar {
-    background: var(--bs-white);
+    background: var(--snc-white);
     transition: 1s;
 }
 
@@ -154,7 +181,7 @@
 .navbar-light .navbar-nav .nav-item.active,
 .navbar-light .navbar-nav .nav-item:hover .nav-link,
 .navbar-light .navbar-nav .nav-item.active .nav-link {
-    color: var(--bs-primary);
+    color: var(--snc-red);
 }
 
 @media (max-width: 991px) {
@@ -184,14 +211,14 @@
         display: flex;
         margin-top: 20px;
         padding-bottom: 20px;
-        background: var(--bs-light);
+        background: var(--snc-yellow-light);
         border-radius: 10px;
     }
 
     .navbar.navbar-expand-lg .navbar-toggler {
         padding: 8px 15px;
-        border: 1px solid var(--bs-primary);
-        color: var(--bs-primary);
+        border: 1px solid var(--snc-red);
+        color: var(--snc-red);
     }
 }
 
@@ -205,8 +232,8 @@
 }
 
 .dropdown .dropdown-menu .dropdown-item:hover {
-    background: var(--bs-primary);
-    color: var(--bs-white);
+    background: var(--snc-red);
+    color: var(--snc-white);
 }
 
 @media (min-width: 992px) {
@@ -225,7 +252,7 @@
         display: flex;
         justify-content: center;
         align-items: center;
-        background: var(--bs-light);
+        background: var(--snc-yellow-light);
         border-radius: 10px;
     }
 
@@ -251,13 +278,12 @@
         transform: rotateX(0deg);
         visibility: visible;
         margin-top: 20px;
-        background: var(--bs-light);
+        background: var(--snc-yellow-light);
         transition: .5s;
         opacity: 1;
     }
 }
 /*** Navbar End ***/
-
 
 /*** Carousel Hero Header Start ***/
 .header-carousel .header-carousel-item {
@@ -270,8 +296,8 @@
     width: 60px;
     height: 60px;
     border-radius: 60px;
-    background: var(--bs-light);
-    color: var(--bs-primary);
+    background: var(--snc-yellow-light); /* fond jaune clair SNC */
+    color: var(--snc-red);               /* icône rouge SNC */
     font-size: 26px;
     display: flex;
     align-items: center;
@@ -285,6 +311,7 @@
     transform: translateX(-50%);
     margin-left: 30px;
 }
+
 .header-carousel .owl-nav .owl-next {
     bottom: 30px;
     right: 50%;
@@ -294,8 +321,8 @@
 
 .header-carousel .owl-nav .owl-prev:hover,
 .header-carousel .owl-nav .owl-next:hover {
-    box-shadow: inset 0 0 100px 0 var(--bs-secondary);
-    color: var(--bs-white);
+    box-shadow: inset 0 0 100px 0 var(--snc-green-light); /* ombre vert clair SNC */
+    color: var(--snc-white);                                /* icône blanche SNC */
 }
 
 .header-carousel .header-carousel-item .carousel-caption {
@@ -304,8 +331,7 @@
     height: 100%;
     left: 0;
     bottom: 0;
-    background: rgba(0, 0, 0, .2);
-    display: flex;
+    background: var(--snc-green);
     align-items: center;
 }
 
@@ -340,12 +366,11 @@
 }
 /*** Carousel Hero Header End ***/
 
-
 /*** Single Page Hero Header Start ***/
 .bg-breadcrumb {
     position: relative;
     overflow: hidden;
-    background: linear-gradient(rgba(1, 95, 201, 0.9), rgba(0, 0, 0, 0.2)), url(../img/bg-breadcrumb.jpg);
+    background: linear-gradient(rgba(215, 28, 38, 0.9), rgba(0, 0, 0, 0.2)), url(../img/bg-breadcrumb.jpg);
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -358,20 +383,19 @@
 }
 
 .bg-breadcrumb .breadcrumb .breadcrumb-item a {
-    color: var(--bs-white);
+    color: var(--snc-white);
 }
 /*** Single Page Hero Header End ***/
-
 
 /*** Feature Start ***/
 .feature .feature-item {
     border-radius: 10px;
-    background: var(--bs-white);
+    background: var(--snc-white);
     transition: 0.5s;
 }
 
 .feature .feature-item:hover {
-    background: var(--bs-primary);
+    background: var(--snc-red);
 }
 
 .feature .feature-item .feature-icon {
@@ -382,7 +406,8 @@
     justify-content: center;
     border-bottom-left-radius: 10px;
     border-bottom-right-radius: 10px;
-    background: var(--bs-light);
+    background: var(--snc-yellow-light);
+    color: var(--snc-red);
 }
 
 .feature .feature-item:hover .feature-icon i {
@@ -398,17 +423,13 @@
     left: 0;
     border-bottom-left-radius: 10px;
     border-bottom-right-radius: 10px;
-    background: var(--bs-dark);
+    background: var(--snc-green-dark);
     transition: 0.5s;
     z-index: 1;
 }
 
 .feature .feature-item:hover .feature-icon::after {
     height: 100%;
-}
-
-.feature .feature-item .feature-icon {
-    color: var(--bs-primary);
 }
 
 .feature .feature-item .feature-icon,
@@ -418,21 +439,22 @@
 }
 
 .feature .feature-item:hover .feature-icon {
-    color: var(--bs-white);
+    color: var(--snc-white);
 }
+
 .feature .feature-item:hover h4,
 .feature .feature-item:hover p {
-    color: var(--bs-white);
+    color: var(--snc-white);
 }
 
 .feature .feature-item:hover a.btn {
-    background: var(--bs-white);
-    color: var(--bs-primary);
+    background: var(--snc-white);
+    color: var(--snc-red);
 }
 
 .feature .feature-item:hover a.btn:hover {
-    background: var(--bs-dark);
-    color: var(--bs-white);
+    background: var(--snc-green-dark);
+    color: var(--snc-white);
 }
 /*** Feature End ***/
 
@@ -441,6 +463,7 @@
 .service .service-item {
     border-radius: 10px;
 }
+
 .service .service-item .service-img {
     position: relative;
     overflow: hidden;
@@ -465,7 +488,7 @@
     left: 0;
     border-top-left-radius: 10px;
     border-top-right-radius: 10px;
-    background: rgba(1, 95, 201, .2);
+    background: rgba(215, 28, 38, 0.2); /* rouge clair */
     transition: 0.5s;
     z-index: 1;
 }
@@ -481,7 +504,7 @@
     right: 25px;
     border-top-left-radius: 10px;
     border-top-right-radius: 10px;
-    background: var(--bs-light);
+    background: var(--snc-yellow-light);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -490,26 +513,26 @@
 }
 
 .service .service-item .service-img .service-icon i {
-    color: var(--bs-primary);
+    color: var(--snc-red);
     transition: 0.5s;
 }
 
 .service .service-item:hover .service-img .service-icon i {
     transform: rotateX(360deg);
-    color: var(--bs-white);
+    color: var(--snc-white);
 }
 
 .service .service-item:hover .service-img .service-icon {
     bottom: 0;
-    color: var(--bs-white);
-    background: var(--bs-primary);
+    color: var(--snc-white);
+    background: var(--snc-red);
 }
 
 .service .service-content {
     position: relative;
     border-bottom-left-radius: 10px;
     border-bottom-right-radius: 10px;
-    background: var(--bs-light);
+    background: var(--snc-yellow-light);
 }
 
 .service .service-item .service-content .service-content-inner {
@@ -524,21 +547,21 @@
 
 .service .service-item:hover .service-content .service-content-inner .h4,
 .service .service-item:hover .service-content .service-content-inner p {
-    color: var(--bs-white);
+    color: var(--snc-white);
 }
 
 .service .service-item:hover .service-content .service-content-inner .btn.btn-primary {
-    color: var(--bs-primary);
-    background: var(--bs-white);
+    color: var(--snc-red);
+    background: var(--snc-white);
 }
 
 .service .service-item:hover .service-content .service-content-inner .btn.btn-primary:hover {
-    color: var(--bs-white);
-    background: var(--bs-dark);
+    color: var(--snc-white);
+    background: var(--snc-green-dark);
 }
 
 .service .service-item:hover .service-content .service-content-inner .h4:hover {
-    color: var(--bs-dark);
+    color: var(--snc-green-dark);
 }
 
 .service .service-item .service-content::after {
@@ -550,7 +573,7 @@
     left: 0;
     border-bottom-left-radius: 10px;
     border-bottom-right-radius: 10px;
-    background: var(--bs-primary);
+    background: var(--snc-red);
     transition: 0.5s;
     z-index: 1;
 }
@@ -561,196 +584,19 @@
 /*** Service End ***/
 
 
+
 /*** FAQs Start ***/
 .faq-section .accordion .accordion-item .accordion-header .accordion-button {
-    color: var(--bs-white);
-    background: rgba(1, 95, 201, .8);
+    color: var(--snc-white);
+    background: rgba(215, 28, 38, 0.8); /* snc-red avec transparence */
     font-size: 18px;
 }
 
 .faq-section .accordion .accordion-item .accordion-header .accordion-button.collapsed {
-    color: var(--bs-primary);
-    background: var(--bs-light);
+    color: var(--snc-red);
+    background: var(--snc-yellow-light);
 }
 /*** FAQs End ***/
-
-
-/*** Blog Start ***/
-.blog .blog-item {
-    border-radius: 10px;
-    transition: 0.5s;
-}
-
-.blog .blog-item:hover {
-    box-shadow: 0 0 45px rgba(0, 0, 0, .1);
-}
-
-.blog .blog-item:hover .blog-content {
-    background: var(--bs-white);
-}
-
-.blog .blog-item .blog-img {
-    border-top-left-radius: 10px;
-    border-top-right-radius: 10px;
-    position: relative;
-    overflow: hidden;
-}
-
-.blog .blog-item .blog-img img {
-    transition: 0.5s;
-}
-
-.blog .blog-item:hover .blog-img img {
-    transform: scale(1.2);
-}
-
-.blog .blog-item .blog-img::after {
-    content: "";
-    position: absolute;
-    width: 100%;
-    height: 0;
-    top: 0;
-    left: 0;
-    border-top-left-radius: 10px;
-    border-top-right-radius: 10px;
-    background: rgba(1, 95, 201, .2);
-    transition: 0.5s;
-    z-index: 1;
-}
-
-.blog .blog-item:hover .blog-img::after {
-    height: 100%;
-}
-
-.blog .blog-item .blog-img .blog-categiry {
-    position: absolute;
-    bottom: 0;
-    right: 0;
-    border-top-left-radius: 10px;
-    display: inline-flex;
-    color: var(--bs-white);
-    background: var(--bs-primary);
-    z-index: 9;
-}
-
-.blog .blog-item .blog-content {
-    border-bottom-left-radius: 10px;
-    border-bottom-right-radius: 10px;
-    background: var(--bs-light);
-}
-
-.blog .blog-item .blog-content a.btn {
-    color: var(--bs-dark);
-}
-
-.blog .blog-item:hover .blog-content a.btn:hover {
-    color: var(--bs-primary);
-}
-/*** Blog End ***/
-
-
-/*** Team Start ***/
-.team .team-item .team-img {
-    position: relative;
-    overflow: hidden;
-    border-top-left-radius: 10px;
-    border-top-right-radius: 10px;
-} 
-
-.team .team-item .team-img img {
-    transition: 0.5s;
-}
-
-.team .team-item:hover .team-img img {
-    transform: scale(1.1);
-}
-
-.team .team-item .team-img::after {
-    content: "";
-    position: absolute;
-    width: 100%;
-    height: 0;
-    top: 0;
-    left: 0;
-    border-top-left-radius: 10px;
-    border-top-right-radius: 10px;
-    transition: 0.5s;
-}
-
-.team .team-item:hover .team-img::after {
-    height: 100%;
-    background: rgba(255, 255, 255, 0.3);
-}
-
-.team .team-item .team-img .team-icon {
-    position: absolute;
-    bottom: 20px;
-    right: 20px;
-    margin-bottom: -100%;
-    transition: 0.5s;
-    z-index: 9;
-}
-
-.team .team-item:hover .team-img .team-icon {
-    margin-bottom: 0;
-}
-
-.team .team-item .team-title {
-    color: var(--bs-white);
-    background: var(--bs-primary);
-    border-bottom-left-radius: 10px;
-    border-bottom-right-radius: 10px;
-    transition: 0.5s;
-}
-
-.team .team-item .team-title h4 {
-    color: var(--bs-white);
-}
-
-.team .team-item:hover .team-title {
-    background: var(--bs-dark);
-}
-/*** Team End ***/
-
-
-/*** Testimonial Start ***/
-.testimonial-carousel .owl-stage-outer {
-    margin-top: 58px;
-    margin-right: -1px;
-}
-
-.testimonial .owl-nav .owl-prev {
-    position: absolute;
-    top: -58px;
-    left: 0;
-    background: var(--bs-primary);
-    color: var(--bs-white);
-    padding: 5px 30px;
-    border-radius: 30px;
-    transition: 0.5s;
-}
-
-.testimonial .owl-nav .owl-prev:hover {
-    background: var(--bs-dark);
-    color: var(--bs-white);
-}
-
-.testimonial .owl-nav .owl-next {
-    position: absolute;
-    top: -58px;
-    right: 0;
-    background: var(--bs-primary);
-    color: var(--bs-white);
-    padding: 5px 30px;
-    border-radius: 30px;
-    transition: 0.5s;
-}
-
-.testimonial .owl-nav .owl-next:hover {
-    background: var(--bs-dark);
-    color: var(--bs-white);
-}
-/*** Testimonial End ***/
 
 
 /*** Contact Start ***/
@@ -766,7 +612,7 @@
     top: 0;
     left: 0;
     border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
-    background: rgba(255, 255, 255, 0.9);
+    background: rgba(255, 255, 255, 0.9); /* on peut aussi utiliser --snc-white si tu veux */
     z-index: 1;
     animation-name: image-efects;
     animation-duration: 10s;
@@ -778,13 +624,9 @@
 
 @keyframes image-efects {
     0%  {border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;}
-
     25% {border-radius: 35% 65% 27% 73% / 71% 25% 75% 29%;}
-
     50% {border-radius: 41% 59% 45% 55% / 32% 21% 79% 68%;}
-
     75% {border-radius: 69% 31% 39% 61% / 70% 83% 17% 30%;}
-
     100% {border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;}
 }
 
@@ -794,10 +636,9 @@
 }
 /*** Contact End ***/
 
-
 /*** Footer Start ***/
 .footer {
-    background: var(--bs-dark);
+    background: var(--snc-green);
 }
 
 .footer .footer-item {
@@ -807,7 +648,7 @@
 
 .footer .footer-item a {
     line-height: 35px;
-    color: var(--bs-body);
+    color: var(--snc-white);
     transition: 0.5s;
 }
 
@@ -816,7 +657,7 @@
 }
 
 .footer .footer-item a:hover {
-    color: var(--bs-primary);
+    color: var(--snc-yellow);
 }
 
 .footer .footer-item .footer-btn a,
@@ -825,13 +666,12 @@
 }
 
 .footer .footer-item .footer-btn a:hover {
-    background: var(--bs-white);
+    background: var(--snc-white);
 }
 
 .footer .footer-item .footer-btn a:hover i {
-    color: var(--bs-primary);
+    color: var(--snc-red);
 }
-
 
 .footer .footer-item .footer-instagram {
     position: relative;
@@ -865,25 +705,22 @@
 }
 
 .footer .footer-item .footer-btn a {
-    background: var(--bs-light);
-    color: var(--bs-primary);
+    background: var(--snc-yellow-light);
+    color: var(--snc-red);
 }
 
 .footer .footer-item .footer-btn a:hover {
-    background: var(--bs-primary);
+    background: var(--snc-red);
 }
 
 .footer .footer-item .footer-btn a:hover i {
-    color: var(--bs-white);
+    color: var(--snc-white);
 }
 /*** Footer End ***/
 
-
-/*** copyright Start ***/
+/*** Copyright Start ***/
 .copyright {
-    background: var(--bs-dark);
-    border-top: 1px solid rgba(255, 255, 255, .08);
+    background: var(--snc-red-dark);
+    border-top: 1px solid rgb(255, 255, 255);
 }
-/*** copyright end ***/
-
-
+/*** Copyright End ***/

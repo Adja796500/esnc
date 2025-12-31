@@ -11,8 +11,11 @@ COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 # Dossier de travail
 WORKDIR /var/www
 
+# copie le dosiier de travail
+COPY . /var/www
+
 # Permissions Laravel
 RUN chown -R www-data:www-data /var/www
 
-
+# Installer les dépendances
 RUN composer install --no-interaction --prefer-dist --optimize-autoloader

@@ -10,7 +10,7 @@
         <ol class="breadcrumb d-flex justify-content-center mb-0 wow fadeInDown" data-wow-delay="0.3s">
             <li class="breadcrumb-item"><a href="{{ url('/') }}">Home</a></li>
             <li class="breadcrumb-item"><a href="#">Pages</a></li>
-            <li class="breadcrumb-item active text-primary">FAQs</li>
+            <li class="breadcrumb-item active text-warning">FAQs</li>
         </ol>    
     </div>
 </div>
@@ -23,7 +23,7 @@
             <div class="col-xl-6 wow fadeInLeft" data-wow-delay="0.2s">
                 <div class="h-100">
                     <div class="mb-5">
-                        <h4 class="text-primary">Questions Fréquentes</h4>
+                        <h4 class="text">Questions Fréquentes</h4>
                         <h1 class="display-4 mb-0">Foire aux Questions</h1>
                     </div>
                     <div class="accordion" id="accordionExample">

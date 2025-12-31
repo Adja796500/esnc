@@ -10,7 +10,7 @@
             <ol class="breadcrumb d-flex justify-content-center mb-0 wow fadeInDown" data-wow-delay="0.3s">
                 <li class="breadcrumb-item"><a href="{{ url('/') }}">Home</a></li>
                 <li class="breadcrumb-item"><a href="#">Pages</a></li>
-                <li class="breadcrumb-item active text-primary">Service</li>
+                <li class="breadcrumb-item active text-warning">Service</li>
             </ol>    
         </div>
     </div>
@@ -20,7 +20,7 @@
     <div class="container-fluid service py-5">
         <div class="container py-5">
             <div class="text-center mx-auto pb-5 wow fadeInUp" data-wow-delay="0.2s" style="max-width: 800px;">
-                <h1 class="text-primary">Nos Services</h1>
+                <h1 class="text">Nos Services</h1>
                 <h6 class="display-4 mb-4">Des services adaptés à vos besoins</h6>
                 <p class="mb-0">La plateforme SNC vous propose la location de stands, l’accès aux plateaux OFF, la participation aux colloques et la gestion des accréditations. 
                     Profitez d’un accompagnement complet pour participer à nos événements de manière simple et professionnelle.
@@ -98,7 +98,7 @@
                             <div class="service-content-inner">
                                 <a href="#" class="d-inline-block h4 mb-4">ACCREDITATION</a>
                                 <p class="mb-4">L’accréditation permet aux participants, médias et invités officiels d’obtenir une autorisation d’accès à l’événement et à ses différentes activités.</p>
-                                <a class="btn btn-primary rounded-pill py-2 px-4" href="#">SOUMETTRE VOTRE DEMANDE</a>
+                                <a class="btn btn-primary rounded-pill py-2 px-4" href="{{ route('accreditation.create') }}">SOUMETTRE VOTRE DEMANDE</a>
                             </div>
                         </div>
                     </div>
