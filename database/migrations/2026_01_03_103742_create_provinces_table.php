@@ -12,8 +12,16 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('provinces', function (Blueprint $table) {
-            $table->id();
-            $table->timestamps();
+            $table->id('id_province');
+            $table->string('nom', 255);    
+            
+             $table->unsignedBigInteger('id_region');
+                $table->foreign('id_region')
+                  ->references('id_region')
+                  ->on('regions')
+                  ->cascadeOnDelete();
+            
+        $table->timestamps();
         });
     }
 

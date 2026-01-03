@@ -11,8 +11,16 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('sites', function (Blueprint $table) {
-            $table->id();
+        Schema::create('regions', function (Blueprint $table) {
+            $table->id('id_region');
+            $table->string('nom', 255);
+
+  $table->unsignedBigInteger('id_pays');
+  $table->foreign('id_pays')
+                  ->references('id_pays')
+                  ->on('pays')
+                  ->cascadeOnDelete();
+
             $table->timestamps();
         });
     }
@@ -22,6 +30,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('sites');
+        Schema::dropIfExists('regions');
     }
 };

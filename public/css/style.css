@@ -335,6 +335,7 @@
     align-items: center;
 }
 
+
 @media (max-width: 991px) {
     .header-carousel .header-carousel-item .carousel-caption {
         padding-top: 45px;

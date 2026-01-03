@@ -11,8 +11,10 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('pays', function (Blueprint $table) {
-            $table->id();
+        Schema::create('colloques', function (Blueprint $table) {
+            $table->id('id_colloque');
+            $table->string('titreCommunication', 100)->nullable();
+            $table->string('modeCommunication', 100)->nullable();
             $table->timestamps();
         });
     }
@@ -22,6 +24,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('pays');
+        Schema::dropIfExists('colloques');
     }
 };

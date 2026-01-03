@@ -11,8 +11,9 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('axe_reflexions', function (Blueprint $table) {
-            $table->id();
+        Schema::create('pays', function (Blueprint $table) {
+            $table->id('id_pays');
+            $table->string('nom', 255);
             $table->timestamps();
         });
     }
@@ -22,6 +23,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('axe_reflexions');
+        Schema::dropIfExists('pays');
     }
 };

@@ -12,7 +12,7 @@
                 <div class="navbar-nav mx-0 mx-lg-auto">
                     <a href="{{ url('/') }}" class="nav-item nav-link">Home</a>
                     <a href="{{ route('about') }}" class="nav-item nav-link">About</a>
-                    <a href="{{ route('services') }}" class="nav-item nav-link active">Services</a>
+                    <a href="{{ route('services') }}" class="nav-item nav-link">Services</a>
                     <div class="nav-item dropdown">
                         <a href="#" class="nav-link" data-bs-toggle="dropdown">
                             <span class="dropdown-toggle">Pages</span>

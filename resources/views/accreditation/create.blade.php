@@ -11,7 +11,7 @@
     @endif
 
     @if($errors->any())
-        <div class="alert alert-danger">
+        <div class="alert alert-danger">        
             <ul>@foreach($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul>
         </div>
     @endif
@@ -45,7 +45,7 @@
         </div>
 
         <div class="row mb-3">
-            <div class="col-md-4"><label>Pays d’origine</label><input type="text" name="pays_origine" class="form-control" required></div>
+            <div class="col-md-4"><label>Pays d’origine</label><input type="text" name="pays" class="form-control" required></div>
             <div class="col-md-4"><label>Profession</label><input type="text" name="profession" class="form-control" required></div>
             <div class="col-md-4"><label>Téléphone (WhatsApp)</label><input type="text" name="telephone" class="form-control" required></div>
         </div>
@@ -94,7 +94,7 @@
         </div>
 
         <div class="row mb-3">
-            <div class="col-md-4"><label>Pays de l’organe de presse</label><input type="text" name="pays_organe" class="form-control" required></div>
+            <div class="col-md-4"><label>Pays de l’organe de presse</label><input type="text" name="pays_organe" class="form-control" ></div>
             <div class="col-md-4"><label>Province (si Burkina Faso)</label><input type="text" name="province" class="form-control"></div>
             <div class="col-md-4"><label>Ville / Commune</label><input type="text" name="ville_organe" class="form-control" required></div>
         </div>

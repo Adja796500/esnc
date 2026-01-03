@@ -22,3 +22,4 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+database/migrations/2025_12_29_134706_create_accreditations_table.php
